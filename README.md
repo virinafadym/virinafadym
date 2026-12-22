@@ -69,6 +69,11 @@ A calculator project demonstrating automated testing, build workflows, and CI/CD
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/virinafadym)
 
+
+## 💻 Competitive Programming
+
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Vero_Eskander)
+
 ---
 
 ⭐ *Always learning, building, and improving.*
