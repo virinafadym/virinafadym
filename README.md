@@ -1,10 +1,12 @@
 # Hi, I'm Virina Fady Magdy 👋
 
-### Software Engineering Student | Aspiring Full-Stack Developer
+### Software Developer | Full-Stack Development | Problem Solving
 
-I'm a Software Engineering student at Suez Canal University, interested in software development, problem-solving, and building practical applications.
+I'm a Software Developer interested in building practical applications and exploring different areas of software development.
 
-I'm continuously learning and improving my programming skills through university projects, personal projects, and technical training.
+I work with multiple programming languages and technologies, focusing on writing clean code, solving problems, and developing efficient software solutions.
+
+I'm passionate about continuous learning, exploring new technologies, and turning ideas into functional projects.
 
 ---
 
