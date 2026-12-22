@@ -52,9 +52,7 @@ A calculator project demonstrating automated testing, build workflows, and CI/CD
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=virinafadym&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=virinafadym&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
